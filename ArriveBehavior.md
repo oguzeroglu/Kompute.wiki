@@ -1,5 +1,5 @@
 # Definition
-`ArriveBehavior` makes a steerable arrive to a target position. The steerable goes towards the target position with maximum speed until it is at least `slowDownRadius` units away from the target. Once it reaches there, it then slows down until it is at least `satisfactionRadius` units away from the target. It then stops.
+`ArriveBehavior` makes a steerable arrive to a target position. The steerable goes towards the target position with maximum speed until it is `slowDownRadius` units away from the target. Once it reaches there, it then slows down until it is `satisfactionRadius` units away from the target. It then stops.
 
 # Usage
 ```javascript
