@@ -7,8 +7,10 @@ Once the hiding position is calculated, this behavior works the same way as [Arr
 ```javascript
 // create the steerable
 var steerable = new Kompute.Steerable("steerable1", new Kompute.Vector3D(), new Kompute.Vector3D(10, 10, 10));
+
 // create an obstacle
 var obstacle = new Kompute.Entity("obstacle1", new Kompute.Vector3D(30, 30, 30), new Kompute.Vector3D(10, 10, 10));
+
 // create another steerable to hide from
 var hideTarget = new Kompute.Steerable("steerable2", new Kompute.Vector3D(), new Kompute.Vector3D(10, 10, 10));
 
