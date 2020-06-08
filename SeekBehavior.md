@@ -1,0 +1,18 @@
+# Definition
+`SeekBehavior` makes a steerable goes to a target position with its maximum acceleration.
+
+# Usage
+```javascript
+// create an instance of SeekBehavior
+var seekBehavior = new Kompute.SeekBehavior();
+
+// create a steerable at (0, 0, 0) of size (50, 50, 50)
+var steerable = new Kompute.Steerable("steerable1", new Kompute.Vector3D(), new Kompute.Vector3D(50, 50, 50));
+
+// set the max velocity and acceleration of steerable
+steerable.maxSpeed = 1000;
+steerable.maxAcceleration = 100;
+
+// set SeekBehavior
+steerable.setBehavior(seekBehavior);
+```
