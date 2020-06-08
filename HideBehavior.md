@@ -1,7 +1,7 @@
 # Definition
 `HideBehavior` always tries to put an obstacle between the steerable and the entity it's hiding from. This behavior requests acceleartion if the target entity is up to `threatDistance` units away from the steerable. It then tries to find the closest obstacle and hides behind it, staying `hideDistance` units away from the obstacle.
 
-Once the hiding position is calculated, this behavior works the same way as [ArriveBehavior](https://github.com/oguzeroglu/Kompute/wiki/ArriveBehavior) to make the steerable arrive there. That's why `satisfactionRadius` and `slowDownRadius` parameters are also configured when creating this behavior.
+Once the hiding position is calculated, this behavior works the same way as [ArriveBehavior](https://github.com/oguzeroglu/Kompute/wiki/ArriveBehavior) to make the steerable arrive there. That's why `satisfactionRadius` and `slowDownRadius` parameters are also configured to create this behavior.
 
 # Usage
 ```javascript
