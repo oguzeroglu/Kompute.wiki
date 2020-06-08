@@ -1,5 +1,5 @@
 # Definition
-`SeekBehavior` makes a steerable goes to a target position with its maximum acceleration.
+`SeekBehavior` makes a steerable goes to a target position with its maximum acceleration. This behavior always seeks a position in maximum acceleration, but never actually arrives there.
 
 # Usage
 ```javascript
@@ -15,4 +15,7 @@ steerable.maxAcceleration = 100;
 
 // set SeekBehavior
 steerable.setBehavior(seekBehavior);
+
+// set a target position to steerable
+steerable.setTargetPosition(new Kompute.Vector3D(100, 200, 300));
 ```
