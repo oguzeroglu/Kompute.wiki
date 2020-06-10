@@ -1,5 +1,5 @@
 # Definition
-`BlendedSteeringBehavior` iterates through all the behaviors passed as parameter, sums up all their requested acceleration by applying their weights.
+`BlendedSteeringBehavior` iterates through all the behaviors passed as parameter, sums up all their requested accelerations by applying their weights.
 
 # Usage
 ```javascript
