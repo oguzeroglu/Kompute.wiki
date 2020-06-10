@@ -54,7 +54,7 @@ debugHelper.deactivate();
 ```
 
 # Logging
-`logger` module logs the internal states of behaviors to console when activated. Note that this logger is a singleton and does not need to be constructed.
+`logger` module logs the internal states of behaviors to console when activated. Note that this module is a singleton and does not need to be constructed.
 
 Usage:
 ```javascript
