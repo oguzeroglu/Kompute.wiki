@@ -6,6 +6,10 @@ PursueBehavior makes a steerable chase a target entity. It calculates where the 
 // create a steerable
 var steerable = new Kompute.Steerable("steerable1", new Kompute.Vector3D(5, 5, 5), new Kompute.Vector3D(10, 10, 10));
 
+// set max speed and acceleration
+steerable.maxSpeed = 100;
+steerable.maxAcceleration = 50;
+
 // create a target steerable to chase
 var targetSteerable = new Kompute.Steerable("target", new Kompute.Vector3D(), new Kompute.Vector3D(10, 10, 10));
 
