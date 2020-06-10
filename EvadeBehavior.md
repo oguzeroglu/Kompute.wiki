@@ -1,6 +1,6 @@
 # Definition
 
-`EvadeBehavior` makes a steerable run away from a target entity. It calculates where the target entity will be in `maxPredictionTime` frames flees from that position. This behavior produces inverse of what [PursueBehavior](https://github.com/oguzeroglu/Kompute/wiki/PursueBehavior) produces.
+`EvadeBehavior` makes a steerable run away from a target entity. It calculates where the target entity will be in `maxPredictionTime` frames and flees from that position. This behavior produces inverse of what [PursueBehavior](https://github.com/oguzeroglu/Kompute/wiki/PursueBehavior) produces.
 
 # Usage
 ```javascript
