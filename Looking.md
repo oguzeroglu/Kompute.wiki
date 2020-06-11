@@ -2,7 +2,7 @@
 Every Kompute entity has a `lookDirection` property representing the direction it's looking towards. The initial value of `lookDirection` is `Vector3D(0, 0, -1)`. Note that this value should not be modified by the user.
 
 # Looking at a target
-`Entity#setLookTarget` API may be used in order to make an Entity look at a target position. In order to achieve realism, this API considers `lookSpeed` propert of the entity in order to gradually look at the target, rather than directly looking at there (turning its head towards the target). Default value of `lookSpeed` is `0.1`.
+`Entity#setLookTarget` API may be used in order to make an Entity look at a target position. In order to achieve realism, this API considers `lookSpeed` property of the entity in order to gradually look at the target, rather than directly looking at there (turning its head towards the target). Default value of `lookSpeed` is `0.1`.
 ```javascript
 // create an Entity or a Steerable
 var entity = new Kompute.Entity("entity1", new Kompute.Vector3D(), new Kompute.Vector3D(10, 20, 30));
