@@ -1,6 +1,6 @@
 # Definition
 
-`PathFollowingBehavior` makes a steerable follow a `path` by making it [seek towards](https://github.com/oguzeroglu/Kompute/wiki/SeekBehavior) each waypoint of the path. The steerable is considered to reach to a certain waypoint if the distance between its position and the waypoint position is less than `satisfactionRadius`. It then seeks toward the next waypoint, until the path is finished (if it's not a looping path).
+`PathFollowingBehavior` makes a steerable follow a `path` by making it [seek towards](https://github.com/oguzeroglu/Kompute/wiki/SeekBehavior) each waypoint of the path respectively. The steerable is considered to reach to a certain waypoint if the distance between its position and the waypoint position is less than `satisfactionRadius`. It then seeks toward the next waypoint, until the path is finished (if it's not a looping path).
 
 If a jump descriptor is added to given path, this behavior automatically initiates a jump when the jump take off position is on the way. In that case, the steerable automatically continues with the `PathFollowingBehavior` when the jump is completed (the steerable landed to the landing position).
 
