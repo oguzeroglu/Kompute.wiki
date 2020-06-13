@@ -1,6 +1,6 @@
 # Definition
 
-`Wander2DBehavior` makes a steerable wander around on a plane. This behavior is designed for FPS like games where the steerable does not walk on the gravity axis (usually the axis Y).
+`Wander2DBehavior` makes a steerable wander around on a plane having given `normal`. This behavior is designed for FPS like games where the steerable does not walk on the gravity axis (usually the axis Y).
 
 This behavior takes the `normal` vector as a parameter. This vector represents the gravity direction (usually this is `Vector3D(0, -1, 0)`). It puts an imaginary circle, having the specified normal and `wanderCircleRadius` units of radius, `wanderCircleDistance` units away from the steerable towards its current direction. It then calculates a displacement force from its position to a random point on the circle. The random point on the circle changes according to the `angleChange` parameter each frame.
 
