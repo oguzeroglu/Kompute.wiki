@@ -20,6 +20,12 @@ graph.addVertex(new Kompute.Vector3D(400, 500, 600));
 
 graph.addEdge(new Kompute.Vector3D(100, 200, 300), new Kompute.Vector3D(400, 500, 600));
 
+// create a World
+var world = new Kompute.World(1000, 1000, 1000, 10);
+
+// insert the graph into the World due to performance optimisation reasons
+world.inserGraph(graph);
+
 // create an instance of RandomPathBehavior
 var randomPathBehavior = new Kompute.RandomPathBehavior({ graph: graph, satisfactionRadius: 50 });
 
