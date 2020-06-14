@@ -53,3 +53,6 @@ var jumpDescriptor = new Kompute.JumpDescriptor({
 // insert the JumpDescriptor into the Path
 path.insertJumpDescriptor(jumpDescriptor);
 ```
+
+# Visualising 
+Paths may be visualised for debugging purposes via `DebugHelper`. See [here](https://github.com/oguzeroglu/Kompute/wiki/Debugging#paths).
