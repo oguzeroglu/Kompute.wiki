@@ -22,9 +22,9 @@ A -> B -> C -> A -> B -> C -> A -> B -> C ...
 var path = new Kompute.Path();
 
 // add waypoints
-path.addWaypoint(new Kompute.Path(100, 200, 300));
-path.addWaypoint(new Kompute.Path(300, 200, 300));
-path.addWaypoint(new Kompute.Path(500, 200, 300));
+path.addWaypoint(new Kompute.Vector3D(100, 200, 300));
+path.addWaypoint(new Kompute.Vector3D(300, 200, 300));
+path.addWaypoint(new Kompute.Vector3D(500, 200, 300));
 ```
 
 # Inserting a JumpDescriptor
@@ -34,9 +34,9 @@ An instance of [JumpDescriptor](https://github.com/oguzeroglu/Kompute/wiki/JumpD
 var path = new Kompute.Path();
 
 // define waypoints
-var wp1 = new Kompute.Path(100, 200, 300);
-var wp2 = new Kompute.Path(300, 200, 300);
-var wp3 = new Kompute.Path(500, 200, 300);
+var wp1 = new Kompute.Vector3D(100, 200, 300);
+var wp2 = new Kompute.Vector3D(300, 200, 300);
+var wp3 = new Kompute.Vector3D(500, 200, 300);
 
 // add waypoints
 path.addWaypoint(wp1);
