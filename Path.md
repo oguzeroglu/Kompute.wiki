@@ -1,6 +1,6 @@
 # Definition
 
-`Path` represents a set of waypoints ([Vector3D](https://github.com/oguzeroglu/Kompute/wiki/Vector3D)) to be consumed by [PathFollowingBehavior](https://github.com/oguzeroglu/Kompute/wiki/PathFollowingBehavior). `rewind` parameter may be used to make the `PathFollowingBehavior` go back when the path is finished. For instance considering a path of following structure:
+`Path` represents a set of waypoints ([Vector3D](https://github.com/oguzeroglu/Kompute/wiki/Vector3D)) to be consumed by [PathFollowingBehavior](https://github.com/oguzeroglu/Kompute/wiki/PathFollowingBehavior) or [RandomWaypointBehavior](https://github.com/oguzeroglu/Kompute/wiki/RandomWaypointBehavior). `rewind` parameter may be used to make the `PathFollowingBehavior` go back when the path is finished. For instance considering a path of following structure:
 ```
 A -> B -> C
 ```
