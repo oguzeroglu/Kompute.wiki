@@ -13,8 +13,6 @@ A -> B -> C -> B -> A
 A -> B -> C -> A -> B -> C -> A -> B -> C ...
 ```
 
-**Paths are designed to be consumed by a single steerable, that's why it is suggested not to share `PathFollowingBehavior` between multiple steerables.**
-
 # Usage
 
 ```javascript
@@ -25,6 +23,12 @@ var path = new Kompute.Path();
 path.addWaypoint(new Kompute.Vector3D(100, 200, 300));
 path.addWaypoint(new Kompute.Vector3D(300, 200, 300));
 path.addWaypoint(new Kompute.Vector3D(500, 200, 300));
+```
+
+**Paths are designed to be consumed by a single steerable, that's why it is suggested not to share `PathFollowingBehavior` between multiple steerables.** In order to use the same `Path` for multiple steerables, the path needs to be cloned first:
+```javascript
+// clonedPath may be used by another PathFollowing or RandomWaypoint behavior
+var clonedPath = path.clone();
 ```
 
 # Inserting a JumpDescriptor
