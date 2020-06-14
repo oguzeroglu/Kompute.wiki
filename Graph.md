@@ -38,3 +38,6 @@ var world = new Kompute.World(1000, 1000, 1000, 10);
 // insert the Graph into the World
 world.insertGraph(graph);
 ```
+
+# Visualising
+Graphs may be visualised for debugging purposes via DebugHelper. See [here](https://github.com/oguzeroglu/Kompute/wiki/Debugging#graphs).
