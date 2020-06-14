@@ -7,7 +7,9 @@
 // Allocates 20 Vector3D objects
 var vectorPool = new Kompute.VectorPool(20);
 
+// Get a Vector3D from the pool
 var vector = vectorPool.get();
 
+// Set its value
 vector.set(10, 20, 30);
 ```
