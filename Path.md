@@ -26,3 +26,30 @@ path.addWaypoint(new Kompute.Path(100, 200, 300));
 path.addWaypoint(new Kompute.Path(300, 200, 300));
 path.addWaypoint(new Kompute.Path(500, 200, 300));
 ```
+
+# Inserting a JumpDescriptor
+An instance of [JumpDescriptor](https://github.com/oguzeroglu/Kompute/wiki/JumpDescriptor) may be inserted into a `Path` in order to automatically trigger a jump while appliying [PathFollowing](https://github.com/oguzeroglu/Kompute/wiki/PathFollowingBehavior) or [RandomWaypoint](https://github.com/oguzeroglu/Kompute/wiki/RandomWaypointBehavior) behaviors.
+```javascript
+// create a Path
+var path = new Kompute.Path();
+
+// define waypoints
+var wp1 = new Kompute.Path(100, 200, 300);
+var wp2 = new Kompute.Path(300, 200, 300);
+var wp3 = new Kompute.Path(500, 200, 300);
+
+// add waypoints
+path.addWaypoint(wp1);
+path.addWaypoint(wp2);
+path.addWaypoint(wp3);
+
+// create a JumpDescriptor from wp1 to wp2
+var jumpDescriptor = new Kompute.JumpDescriptor({
+  takeoffPosition: wp1, landingPosition: wp2,
+  runupSatisfactionRadius: 100, takeoffPositionSatisfactionRadius: 100,
+  takeoffVelocitySatisfactionRadius: 100
+});
+
+// insert the JumpDescriptor into the Path
+path.insertJumpDescriptor(jumpDescriptor);
+```
