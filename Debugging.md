@@ -2,6 +2,8 @@
 
 `DebugHelper` class helps programmers to visually debug their Kompute worlds. This class expects a [three.js](https://threejs.org/) constructor for 3D rendering.
 
+## Entities
+
 To visualise entities, their look direciton and speed:
 ```javascript
 // create a DebugHelper instance
@@ -15,6 +17,8 @@ var debugHelper = new Kompute.DebugHelper(
 debugHelper.activate();
 ```
 
+## Paths
+
 To visualise Paths:
 ```javascript
 // create an instance of DebugHelper
@@ -27,6 +31,8 @@ path.addWaypoint(new Kompute.Vector3D(100, 200, 300));
 // visualise the Path using debugHelper
 debugHelper.visualisePath(path);
 ```
+
+## Graphs
 
 To visualisa Graphs:
 ```javascript
@@ -47,6 +53,8 @@ graph.addEdge(v1, v2);
 // visualise the Graph
 debugHelper.visualiseGraph(graph);
 ```
+
+## Deactivating
 
 Deactivating `DebugHelper`:
 ```javascript
