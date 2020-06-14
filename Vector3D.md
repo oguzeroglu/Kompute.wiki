@@ -11,7 +11,7 @@ var vector2 = new Kompute.Vector3D();
 ```
 
 ## Setting a vector
-For performance reasons, it's best to create a vector once, then set its value when necessary.
+For performance reasons, it's best to create a vector once, then set its value when necessary. See: [VectorPool](https://github.com/oguzeroglu/Kompute/wiki/VectorPool)
 ```javascript
 var vector = new Kompute.Vector3D();
 
