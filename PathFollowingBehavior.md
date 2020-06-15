@@ -25,4 +25,9 @@ var pathFollowingBehavior = new Kompute.PathFollowingBehavior({ path: path, sati
 
 // set the behavior
 steerable.setBehavior(pathFollowingBehavior);
+
+// listen to path finish if necessary
+path.finishCallback = function(){
+  console.log("Path is finished.");
+};
 ```
