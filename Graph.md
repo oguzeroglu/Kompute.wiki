@@ -40,7 +40,7 @@ world.insertGraph(graph);
 ```
 
 # Inserting a JumpDescriptor
-An instance of [JumpDescriptor](https://github.com/oguzeroglu/Kompute/wiki/JumpDescriptor) may be inserted into `Graph` in order to automatically trigger a jump while applying [RandomPathBehavior](https://github.com/oguzeroglu/Kompute/wiki/RandomPathBehavior). To succesffully insert a `JumpDescriptor` into a `Graph`, both `landingPosition` and `takeoffPosition` has to be present as vertices in the `Graph`. If there's no edge present from `landingPosition` to `takeoffPosition`, an edge is automatically created while inserting the `JumpDescriptor`.
+An instance of [JumpDescriptor](https://github.com/oguzeroglu/Kompute/wiki/JumpDescriptor) may be inserted into `Graph` in order to automatically trigger a jump while applying [RandomPathBehavior](https://github.com/oguzeroglu/Kompute/wiki/RandomPathBehavior). To successfully insert a `JumpDescriptor` into a `Graph`, both `landingPosition` and `takeoffPosition` has to be present as vertices in the `Graph`. If there's no edge present from `landingPosition` to `takeoffPosition`, an edge is automatically created while inserting the `JumpDescriptor`.
 
 ```javascript
 // create an instance of JumpDescriptor
