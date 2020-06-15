@@ -2,7 +2,7 @@
 
 `jump` API of steerables may be used in order to make a steerable jump through given [JumpDescriptor](https://github.com/oguzeroglu/Kompute/wiki/JumpDescriptor). If a jump described by given `JumpDescriptor` is unachievable, the `jump` API returns false.
 
-`jump` API also expects `toRunupBehavior`. This represents the behavior immediately activated via the `jump` API to make a steerable go until the `takeoffPosition` of the `JumpDescriptor`. This maybe any sort of behavior which consumes a target position (for instance [SeekBehavior](https://github.com/oguzeroglu/Kompute/wiki/SeekBehavior)).
+`jump` API also expects `toRunupBehavior`. This represents the behavior immediately activated via the `jump` API to make a steerable go until the `takeoffPosition` of the `JumpDescriptor`. This may be any sort of behavior which consumes a target position (for instance [SeekBehavior](https://github.com/oguzeroglu/Kompute/wiki/SeekBehavior)).
 
 `jump` API takes the full control of the steerable. Once the run-up is completed via `toRunupBehavior`, it then automatically switches to the `jumpBehavior` of the steerable. This behavior may be set via `setJumpBehavior` API of the steerable. `setJumpCompletionListener` API may be used to listen for jump completion. Users may then manually set another behavior to the steerable to keep them moving normally.
 
