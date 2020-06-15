@@ -1,5 +1,5 @@
 # Definition
-`JumpBehavior` help steerables achieve a [jump](https://github.com/oguzeroglu/Kompute/wiki/Jumping). Unlike other behaviors, this behavior needs to be set via `setJumpBehavior` API.
+`JumpBehavior` helps steerables achieve a [jump](https://github.com/oguzeroglu/Kompute/wiki/Jumping). Unlike other behaviors, this behavior needs to be set via `setJumpBehavior` API.
 
 # Usage
 ```javascript
