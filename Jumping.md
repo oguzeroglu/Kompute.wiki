@@ -57,7 +57,7 @@ See [how to insert a jump descriptor into a Path](https://github.com/oguzeroglu/
 
 See [how to insert a jump descriptor into a Graph](https://github.com/oguzeroglu/Kompute/wiki/Graph#inserting-a-jumpdescriptor).
 
-If a jump descriptor is inserted into a Path or a Graph, any behavior that consumes a Path or a Graph([PathFollowingBehavior](https://github.com/oguzeroglu/Kompute/wiki/PathFollowingBehavior), [RandomWaypointBehavior](https://github.com/oguzeroglu/Kompute/wiki/RandomWaypointBehavior) and [RandomPathBehavior](https://github.com/oguzeroglu/Kompute/wiki/RandomPathBehavior)) is capable of automatically triggering a jump when necessary. Users need to set a jump behavior to steerables in order to benefit from this functionality. Behaviors who trigger a jump, also set bring back the original behavior of the steerable once the jump is completed. That's why users don't need to manually listen to jump completion and perform this themselves unlike manual jumping.
+If a jump descriptor is inserted into a Path or a Graph, any behavior that consumes a Path or a Graph ([PathFollowingBehavior](https://github.com/oguzeroglu/Kompute/wiki/PathFollowingBehavior), [RandomWaypointBehavior](https://github.com/oguzeroglu/Kompute/wiki/RandomWaypointBehavior) and [RandomPathBehavior](https://github.com/oguzeroglu/Kompute/wiki/RandomPathBehavior)) is capable of automatically triggering a jump when necessary. Users need to set a jump behavior to steerables in order to benefit from this functionality. Behaviors who trigger a jump, also bring back the original behavior of the steerable once the jump is completed. That's why users don't need to manually listen to jump completion and perform this themselves unlike manual jumping.
 
 ```javascript
 // create a Path
