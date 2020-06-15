@@ -58,6 +58,16 @@ var jumpDescriptor = new Kompute.JumpDescriptor({
 path.insertJumpDescriptor(jumpDescriptor);
 ```
 
+# Listening for Finish
+`finishCallback` property may be used to listen for `Path` finish. This callback function is executed when a `Path` is finished, if the `loop` parameter is not set to true.
+
+```javascript
+// set the finish callback
+path.finishCallback = function(){
+  console.log("Path is finished.");
+};
+```
+
 # Visualising 
 Paths may be visualised for debugging purposes via `DebugHelper`. See [here](https://github.com/oguzeroglu/Kompute/wiki/Debugging#paths).
 
