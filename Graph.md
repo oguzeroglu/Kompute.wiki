@@ -39,5 +39,20 @@ var world = new Kompute.World(1000, 1000, 1000, 10);
 world.insertGraph(graph);
 ```
 
+# Inserting a JumpDescriptor
+An instance of [JumpDescriptor](https://github.com/oguzeroglu/Kompute/wiki/JumpDescriptor) may be inserted into `Graph` in order to automatically trigger a jump while applying [RandomPathBehavior](https://github.com/oguzeroglu/Kompute/wiki/RandomPathBehavior). To succesffully insert a `JumpDescriptor` into a `Graph`, both `landingPosition` and `takeoffPosition` has to be present as vertices in the `Graph`. If there's no edge present from `landingPosition` to `takeoffPosition`, an edge is automatically created while inserting the `JumpDescriptor`.
+
+```javascript
+// create an instance of JumpDescriptor
+var jumpDescriptor = new Kompute.JumpDescriptor({
+  takeoffPosition: vertex, landingPosition: vertex2,
+  runupSatisfactionRadius: 100, takeoffPositionSatisfactionRadius: 100,
+  takeoffVelocitySatisfactionRadius: 100
+});
+
+// add the jump descriptor to the graph
+graph.addJumpDescriptor(jumpDescriptor)
+``` 
+
 # Visualising
 Graphs may be visualised for debugging purposes via DebugHelper. See [here](https://github.com/oguzeroglu/Kompute/wiki/Debugging#graphs).
