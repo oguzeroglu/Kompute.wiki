@@ -60,3 +60,6 @@ path.insertJumpDescriptor(jumpDescriptor);
 
 # Visualising 
 Paths may be visualised for debugging purposes via `DebugHelper`. See [here](https://github.com/oguzeroglu/Kompute/wiki/Debugging#paths).
+
+# Usage with AStar
+[AStar](https://github.com/oguzeroglu/Kompute/wiki/AStar) instances contain a `path` property which can be piped to `PathFollowingBehavior`. See [here](https://github.com/oguzeroglu/Kompute/wiki/AStar#usage).
