@@ -42,3 +42,6 @@ steerable.setBehavior(pathFollowingBehavior);
 ```
 
 This refreshes the `PathFollowingBehavior` everytime the shortest path is computed.
+
+# Integrating jump
+A `JumpDescriptor` may be inserted into the `Graph` in order to automatically activate jump behavior while following the `Path` constructed by the `AStar`. See [here](https://github.com/oguzeroglu/Kompute/wiki/Graph#inserting-a-jumpdescriptor).
