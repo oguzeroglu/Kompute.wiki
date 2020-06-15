@@ -2,6 +2,8 @@
 
 `Graph` is a `Kompute` implementation of the [Graph data structure](https://en.wikipedia.org/wiki/Graph_(abstract_data_type)). Kompute Graphs are implemented as directed graph and weights of the edges are calculated based on the distance between two vertices. `Graphs` may be consumed via [RandomPathBehavior](https://github.com/oguzeroglu/Kompute/wiki/RandomPathBehavior).
 
+[AStar](https://github.com/oguzeroglu/Kompute/wiki/AStar) class may be used to generate the most optimal [Path](https://github.com/oguzeroglu/Kompute/wiki/Path) from one vertex of the `Graph` to another.
+
 # Usage
 
 ```javascript
