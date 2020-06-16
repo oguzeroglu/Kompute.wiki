@@ -1,7 +1,7 @@
 # Definition
 `Steerable` is a specific type of [Entity](https://github.com/oguzeroglu/Kompute/wiki/Entity) which can be controlled by steering behaviors. Steerables may move and jump depending on their behaviors.
 
-Steerables need to be inserted into a [world](https://github.com/oguzeroglu/Kompute/wiki/World) in order to be controlled by steering behaviors.
+Steerables need to be inserted into a [world](https://github.com/oguzeroglu/Kompute/wiki/World) in order to be controlled by [steering behaviors](https://github.com/oguzeroglu/Kompute/wiki/Steering-Behaviors).
 
 # Usage
 
