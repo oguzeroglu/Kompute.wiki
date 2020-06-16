@@ -14,4 +14,7 @@ var worldDepth = 1000;
 var binSize = 50; // binSize defines what is considered nearby. A greater binSize means objects more far away are considered nearby to a given position
 
 var world = new Kompute.World(worldWidth, worldHeight, worldDepth, binSize);
+
+// This is useful for jumping
+world.setGravity(-900);
 ```
