@@ -1,6 +1,6 @@
 # Definition
 
-`Entity` is the basis of `Kompute` objects. When inserted into a world, entities are consiered as box-shaped obstacles. Note that each steerable is also an `entity`.
+`Entity` is the basis of `Kompute` objects. When inserted into a [world](https://github.com/oguzeroglu/Kompute/wiki/World), entities are consiered as box-shaped obstacles. Note that each steerable is also an `entity`.
 
 # Usage
 
