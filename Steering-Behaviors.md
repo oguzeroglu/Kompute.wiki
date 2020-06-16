@@ -1,4 +1,4 @@
-Following steering behaviors are implemented via `Kompute`
+Following steering behaviors are implemented by `Kompute`
 
 * [AlignBehavior](https://github.com/oguzeroglu/Kompute/wiki/AlignBehavior)
 * [ArriveBehavior](https://github.com/oguzeroglu/Kompute/wiki/ArriveBehavior)
