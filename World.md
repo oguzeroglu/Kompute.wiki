@@ -4,6 +4,8 @@
 
 Note that steerables need to be insert into a `world` in order to move.
 
+A `World` may have a gravity set via `setGravity` API. This is necessary for [jumping](https://github.com/oguzeroglu/Kompute/wiki/Jumping).
+
 # Usage
 ```javascript
 
