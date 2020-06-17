@@ -3,7 +3,7 @@
 # Getting Started
 
 Create a [World](https://github.com/oguzeroglu/Kompute/wiki/World):
-```javsacript
+```javascript
 var worldWidth = 1000;
 var worldHeight = 1000;
 var worldDepth = 1000;
@@ -13,7 +13,7 @@ var world = new Kompute.World(worldWidth, worldHeight, worldDepth, binSize);
 ```
 
 Create a [Steerable](https://github.com/oguzeroglu/Kompute/wiki/Steerable):
-```javsacript
+```javascript
 var steerableID = "steerable1";
 var steerableCenterPosition = new Kompute.Vector3D(0, 50, 0);
 var steerableSize = new Kompute.Vector3D(25, 25, 25);
@@ -22,23 +22,23 @@ var steerable = new Kompute.Steerable(steerableID, steerableCenterPosition, stee
 ```
 
 Insert the steerable into the world:
-```javsacript
+```javascript
 world.insertEntity(steerable);
 ```
 
 Create a new [Steering Behavior](https://github.com/oguzeroglu/Kompute/wiki/Steering-Behaviors):
-```javsacript
+```javascript
 // this could be any type of Steering behavior
 var behavior = new Kompute.SteeringBehavior();
 ```
 
 Set the behavior:
-```javsacript
+```javascript
 steerable.setBehavior(behavior);
 ```
 
 Update the steerable (ideally 60 times per second):
-```javsacript
+```javascript
 function update() {
   steerable.update();
 
