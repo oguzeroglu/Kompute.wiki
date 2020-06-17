@@ -46,7 +46,6 @@ function update() {
 update();
 
 // to update the position of the steerable
-// to update the position of the entity
 var newPosition = new Kompute.Vector3D(0, 30, 0);
 steerable.setPosition(newPosition);
 ```
