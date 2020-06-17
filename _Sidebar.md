@@ -1,5 +1,9 @@
 ## Table of Contents
 
+* Path
+  * [Path](https://github.com/oguzeroglu/Kompute/wiki/Path)
+  * [Graph](https://github.com/oguzeroglu/Kompute/wiki/Graph)
+  * [AStar](https://github.com/oguzeroglu/Kompute/wiki/AStar)
 * [Steering Behaviors](https://github.com/oguzeroglu/Kompute/wiki/Steering-Behaviors)
   * [AlignBehavior](https://github.com/oguzeroglu/Kompute/wiki/AlignBehavior)
   * [ArriveBehavior](https://github.com/oguzeroglu/Kompute/wiki/ArriveBehavior)
