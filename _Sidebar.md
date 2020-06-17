@@ -34,3 +34,4 @@
 * Extra
   * [Looking](https://github.com/oguzeroglu/Kompute/wiki/Looking)
   * [Jumping](https://github.com/oguzeroglu/Kompute/wiki/Jumping)
+  * [Debugging](https://github.com/oguzeroglu/Kompute/wiki/Debugging)
