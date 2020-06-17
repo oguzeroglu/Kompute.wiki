@@ -1,5 +1,9 @@
 ## Table of Contents
 
+* Core
+  * [Entity](https://github.com/oguzeroglu/Kompute/wiki/Entity)
+  * [World](https://github.com/oguzeroglu/Kompute/wiki/World)
+  * [Steerable](https://github.com/oguzeroglu/Kompute/wiki/Steerable)
 * Path
   * [Path](https://github.com/oguzeroglu/Kompute/wiki/Path)
   * [Graph](https://github.com/oguzeroglu/Kompute/wiki/Graph)
@@ -24,4 +28,9 @@
   * [SeparationBehavior](https://github.com/oguzeroglu/Kompute/wiki/SeparationBehavior)
   * [Wander2DBehavior](https://github.com/oguzeroglu/Kompute/wiki/Wander2DBehavior)
   * [Wander3DBehavior](https://github.com/oguzeroglu/Kompute/wiki/Wander3DBehavior)
-
+* Math
+  * [Vector3D](https://github.com/oguzeroglu/Kompute/wiki/Vector3D)
+  * [VectorPool](https://github.com/oguzeroglu/Kompute/wiki/VectorPool)
+* Extra
+  * [Looking](https://github.com/oguzeroglu/Kompute/wiki/Looking)
+  * [Jumping](https://github.com/oguzeroglu/Kompute/wiki/Jumping)
