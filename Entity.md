@@ -21,4 +21,8 @@ var entity = new Kompute.Entity("entity1", entityCenterPosition, entitySize);
 
 // insert the Entity into the World
 world.insertEntity(entity);
+
+// to update the position of the entity
+var newPosition = new Kompute.Vector3D(10, 30, 10);
+entity.setPosition(newPosition);
 ```
