@@ -2,7 +2,7 @@
 
 * [Steering Behaviors](https://github.com/oguzeroglu/Kompute/wiki/Steering-Behaviors)
   * [AlignBehavior](https://github.com/oguzeroglu/Kompute/wiki/AlignBehavior)
-  * [https://github.com/oguzeroglu/Kompute/wiki/ArriveBehavior](https://github.com/oguzeroglu/Kompute/wiki/ArriveBehavior)
+  * [ArriveBehavior](https://github.com/oguzeroglu/Kompute/wiki/ArriveBehavior)
   * [AvoidBehavior](https://github.com/oguzeroglu/Kompute/wiki/AvoidBehavior)
   * [https://github.com/oguzeroglu/Kompute/wiki/Steering-Behaviors](https://github.com/oguzeroglu/Kompute/wiki/BlendedSteeringBehavior)
   * [CohesionBehavior](https://github.com/oguzeroglu/Kompute/wiki/CohesionBehavior)
