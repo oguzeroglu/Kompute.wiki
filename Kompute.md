@@ -1,0 +1,54 @@
+`Kompute` is a lightweight and efficient [steering](https://www.red3d.com/cwr/steer/gdc99/) library for AI movement. It's not a visual library and generates numbers (velocity & position data), that's why it may be easily plugged into any codebase.
+
+# Getting Started
+
+Create a [World](https://github.com/oguzeroglu/Kompute/wiki/World):
+```javsacript
+var worldWidth = 1000;
+var worldHeight = 1000;
+var worldDepth = 1000;
+var binSize = 50;
+
+var world = new Kompute.World(worldWidth, worldHeight, worldDepth, binSize);
+```
+
+Create a [Steerable](https://github.com/oguzeroglu/Kompute/wiki/Steerable):
+```javsacript
+var steerableID = "steerable1";
+var steerableCenterPosition = new Kompute.Vector3D(0, 50, 0);
+var steerableSize = new Kompute.Vector3D(25, 25, 25);
+
+var steerable = new Kompute.Steerable(steerableID, steerableCenterPosition, steerableSize);
+```
+
+Insert the steerable into the world:
+```javsacript
+world.insertEntity(steerable);
+```
+
+Create a new [Steering Behavior](https://github.com/oguzeroglu/Kompute/wiki/Steering-Behaviors):
+```javsacript
+// this could be any type of Steering behavior
+var behavior = new Kompute.SteeringBehavior();
+```
+
+Set the behavior:
+```javsacript
+steerable.setBehavior(behavior);
+```
+
+Update the steerable (ideally 60 times per second):
+```javsacript
+function update() {
+  steerable.update();
+
+  // steerable.position -> the updated position of the steerable
+  // steerable.velocity -> the updated velocity of the steerable
+  // You may visualise the steerable with any rendering library
+  // You may use the velocity with a physics engine
+
+  requestAnimationFrame(update);
+}
+
+update();
+```
