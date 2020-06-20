@@ -19,4 +19,13 @@ var world = new Kompute.World(worldWidth, worldHeight, worldDepth, binSize);
 
 // This is useful for jumping
 world.setGravity(-900);
+
+// Create an entity
+var entity = new Kompute.Entity("entity1", new Kompute.Vector3D(), new Kompute.Vector3D(10, 10, 10));
+
+// Insert the entity to the world
+world.insertEntity(entity);
+
+// Remove the entity form the world
+world.removeEntity(entity);
 ```
