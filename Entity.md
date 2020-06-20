@@ -26,6 +26,10 @@ world.insertEntity(entity);
 var newPosition = new Kompute.Vector3D(10, 30, 10);
 entity.setPosition(newPosition);
 
+// to update the size of the entity
+var newSize = new Kompute.Vector3D(10, 10, 10);
+entity.setSize(newSize);
+
 // to remove the entity
 world.removeEntity(entity);
 ```
