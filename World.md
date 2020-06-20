@@ -26,6 +26,6 @@ var entity = new Kompute.Entity("entity1", new Kompute.Vector3D(), new Kompute.V
 // Insert the entity to the world
 world.insertEntity(entity);
 
-// Remove the entity form the world
+// Remove the entity from the world
 world.removeEntity(entity);
 ```
