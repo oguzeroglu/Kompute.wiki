@@ -55,7 +55,7 @@ var jumpDescriptor = new Kompute.JumpDescriptor({
 });
 
 // insert the JumpDescriptor into the Path
-path.insertJumpDescriptor(jumpDescriptor);
+path.addJumpDescriptor(jumpDescriptor);
 ```
 
 # Listening for Finish
