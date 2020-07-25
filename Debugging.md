@@ -30,6 +30,9 @@ path.addWaypoint(new Kompute.Vector3D(100, 200, 300));
 
 // visualise the Path using debugHelper
 debugHelper.visualisePath(path);
+
+// or to specify the size of the waypoint visualisation (default size is 5 units)
+// debugHelper.visualisePath(path, 15); // this visualises the waypoints with 15 units of size.
 ```
 
 ### AStar Paths
