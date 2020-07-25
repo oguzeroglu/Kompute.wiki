@@ -45,3 +45,6 @@ This refreshes the `PathFollowingBehavior` everytime the shortest path is comput
 
 # Integrating jump
 A `JumpDescriptor` may be inserted into the `Graph` in order to automatically activate jump behavior while following the `Path` constructed by the `AStar`. See [here](https://github.com/oguzeroglu/Kompute/wiki/Graph#inserting-a-jumpdescriptor).
+
+# Visualising
+AStar instances may be visualised via `DebugHelper#visualiseAStar` API. See [here](https://github.com/oguzeroglu/Kompute/wiki/Debugging#astar-paths).
