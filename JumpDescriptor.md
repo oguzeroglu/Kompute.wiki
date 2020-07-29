@@ -14,3 +14,7 @@ var jumpDescriptor = new Kompute.JumpDescriptor({
   takeoffVelocitySatisfactionRadius: 20
 });
 ```
+
+# Visualising
+
+JumpDescriptors may be visualised via `DebugHelper#visualiseJumpDescriptor` API. See [here](https://github.com/oguzeroglu/Kompute/wiki/Debugging#jumpdescriptors). 
