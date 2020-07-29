@@ -4,6 +4,7 @@
   * [Entity](https://github.com/oguzeroglu/Kompute/wiki/Entity)
   * [World](https://github.com/oguzeroglu/Kompute/wiki/World)
   * [Steerable](https://github.com/oguzeroglu/Kompute/wiki/Steerable)
+  * [JumpDescriptor](https://github.com/oguzeroglu/Kompute/wiki/JumpDescriptor)
 * Path
   * [Path](https://github.com/oguzeroglu/Kompute/wiki/Path)
   * [Graph](https://github.com/oguzeroglu/Kompute/wiki/Graph)
