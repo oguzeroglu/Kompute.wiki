@@ -52,7 +52,7 @@ debugHelper.visualiseAStar(aStar);
 
 ## Graphs
 
-To visualisa Graphs:
+To visualise Graphs:
 ```javascript
 // create an instance of DebugHelper
 var debugHelper = new Kompute.DebugHelper(world, threeInstance, scene);
@@ -70,6 +70,23 @@ graph.addEdge(v1, v2);
 
 // visualise the Graph
 debugHelper.visualiseGraph(graph);
+```
+
+## JumpDescriptors
+
+To visualise JumpDescriptors:
+```javascript
+// create an instance of JumpDescriptor
+var jumpDescriptor = new Kompute.JumpDescriptor({
+  takeoffPosition: new Kompute.Vector3D(100, 0, 0),
+  landingPosition: new Kompute.Vector3D(150, 100, 0),
+  runupSatisfactionRadius: 50,
+  takeoffPositionSatisfactionRadius: 35,
+  takeoffVelocitySatisfactionRadius: 20
+});
+
+// visualise the JumpDescriptor. This renders a 3D Bezier curve.
+debugHelper.visualiseJumpDescriptor(jumpDescriptor);
 ```
 
 ## Deactivating
