@@ -51,6 +51,18 @@ steerable.setJumpCompletionListener(function(){
 });
 ```
 
+## Canceling a Jump
+
+`Steerable#cancelJump` API may be used in order to cancel an ongoing jump. Note that this method does nothing and returns false in case there's no ongoing jump. The linear acceleration and the velocity of the steerable is reset after jump cancelation.
+
+```javascript
+// perform jump
+steerable.jump(toRunupBehavior, jumpDescriptor);
+
+// cancel jump
+steerable.cancelJump();
+```
+
 # Jumping via path following
 
 See [how to insert a jump descriptor into a Path](https://github.com/oguzeroglu/Kompute/wiki/Path#inserting-a-jumpdescriptor).
