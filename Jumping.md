@@ -53,7 +53,7 @@ steerable.setJumpCompletionListener(function(){
 
 ## Canceling a Jump
 
-`Steerable#cancelJump` API may be used in order to cancel an ongoing jump. Note that this method does nothing and returns false in case there's no ongoing jump. The linear acceleration and the velocity of the steerable is reset after jump cancelation.
+`Steerable#cancelJump` API may be used in order to cancel an ongoing jump. Note that this method does nothing and returns false in case there's no ongoing jump. The linear acceleration and the velocity of the steerable are reset after jump cancelation.
 
 ```javascript
 // perform jump
