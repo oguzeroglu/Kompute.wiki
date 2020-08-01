@@ -1,6 +1,10 @@
 # Definition
 
-`JumpDescriptor` describes how a steerable jumps between two points. The jump starts from `takeoffPosition` and ends in `landingPosition`. Steerable performs a run-up before the jump until the distance between the position of the steerable and `takeoffPosition` is less than `runupSatisfactionRadius`. The steerable then tries to match its speed with the calcualted jump speed. When the difference between the speed of the steerable and the calculated jump speed is less than `takeoffVelocitySatisfactionRadius` the target speed is considered to be achieved. After the run-up, the jump is performed when the distance between the steerables position and the `takeoffPosition` is less than `takeoffPositionSatisfactionRadius`.
+`JumpDescriptor` describes how a steerable jumps between two points. The jump starts from `takeoffPosition` and ends in `landingPosition`. Steerable goes towards the `takeoffPosition` until the distance between its position and the takeoffPosition` is less than `takeoffPositionSatisfactionRadius`. Once the satisfaction radius is reached, the steerable performs a jump by setting its velocity to:
+
+`(vx calculated by JumpDescriptor, jumpSpeed of the steerable, vz calculated by JumpDescriptor)`.
+
+Note that `JumpDescriptor` is designed to describe jumps on the axis Y.
 
 # Usage
 
@@ -9,9 +13,7 @@
 var jumpDescriptor = new Kompute.JumpDescriptor({
   takeoffPosition: new Kompute.Vector3D(100, 0, 0),
   landingPosition: new Kompute.Vector3D(150, 100, 0),
-  runupSatisfactionRadius: 50,
-  takeoffPositionSatisfactionRadius: 35,
-  takeoffVelocitySatisfactionRadius: 20
+  takeoffPositionSatisfactionRadius: 35
 });
 ```
 
