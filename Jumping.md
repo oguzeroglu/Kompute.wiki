@@ -1,6 +1,6 @@
 # Manual jumping
 
-`jump` API of steerables may be used in order to make a steerable jump through given [JumpDescriptor](https://github.com/oguzeroglu/Kompute/wiki/JumpDescriptor). If a jump described by given `JumpDescriptor` is unachievable, the `jump` API returns false.
+`jump` API of steerables may be used in order to make a steerable jump through given [JumpDescriptor](https://github.com/oguzeroglu/Kompute/wiki/JumpDescriptor). If a jump described by given `JumpDescriptor` is unachievable, the `jump` API returns false, it returns true otherwise.
 
 `jump` API also expects `toTakeoffBehavior`. This represents the behavior immediately activated via the `jump` API to make a steerable go until the `takeoffPosition` of the `JumpDescriptor`. This may be any sort of behavior which consumes a target position (for instance [SeekBehavior](https://github.com/oguzeroglu/Kompute/wiki/SeekBehavior)).
 
