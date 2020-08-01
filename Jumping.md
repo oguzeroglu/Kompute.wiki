@@ -2,11 +2,11 @@
 
 `jump` API of steerables may be used in order to make a steerable jump through given [JumpDescriptor](https://github.com/oguzeroglu/Kompute/wiki/JumpDescriptor). If a jump described by given `JumpDescriptor` is unachievable, the `jump` API returns false.
 
-`jump` API also expects `toRunupBehavior`. This represents the behavior immediately activated via the `jump` API to make a steerable go until the `takeoffPosition` of the `JumpDescriptor`. This may be any sort of behavior which consumes a target position (for instance [SeekBehavior](https://github.com/oguzeroglu/Kompute/wiki/SeekBehavior)).
+`jump` API also expects `toTakeoffBehavior`. This represents the behavior immediately activated via the `jump` API to make a steerable go until the `takeoffPosition` of the `JumpDescriptor`. This may be any sort of behavior which consumes a target position (for instance [SeekBehavior](https://github.com/oguzeroglu/Kompute/wiki/SeekBehavior)).
 
-`jump` API takes the full control of the steerable. Once the run-up is completed via `toRunupBehavior`, it then automatically switches to the [jumpBehavior](https://github.com/oguzeroglu/Kompute/wiki/JumpBehavior) of the steerable. This behavior may be set via `setJumpBehavior` API of the steerable. `setJumpCompletionListener` API may be used to listen for jump completion. Users may then manually set another behavior to the steerable to keep them moving normally.
+`jump` API takes the full control of the steerable. Once the the distance between the steerable and the takeoff point is less than the takeoff satisfaction radius defined by the `JumpDescriptor`, it then automatically switches to the [jumpBehavior](https://github.com/oguzeroglu/Kompute/wiki/JumpBehavior) of the steerable. This behavior may be set via `setJumpBehavior` API of the steerable. `setJumpCompletionListener` API may be used to listen for jump completion. Users may then manually set another behavior to the steerable to keep them moving normally.
 
-Note that `Kompute` jumps are performed on the `Y axis`.
+Note that `Kompute` jumps are performed on the `axis Y`.
 
 ```javascript
 // create a World
@@ -30,19 +30,17 @@ world.insertEntity(steerable);
 var jumpDescriptor = new Kompute.JumpDescriptor({
   takeoffPosition: new Kompute.Vector3D(-70, 25, 25),
   landingPosition: new Kompute.Vector3D(60, 75, 25),
-  runupSatisfactionRadius: 10,
   takeoffPositionSatisfactionRadius: 5,
-  takeoffVelocitySatisfactionRadius: 100
 });
 
 // set the jump behavior of the steerable
 steerable.setJumpBehavior(new Kompute.JumpBehavior());
 
-// create a behavior to perform the run-up
-var toRunupBehavior = new Kompute.SeekBehavior();
+// create a behavior to go towards the takeoff point
+var toTakeoffBehavior = new Kompute.SeekBehavior();
 
 // perform jump
-steerable.jump(toRunupBehavior, jumpDescriptor);
+steerable.jump(toTakeoffBehavior, jumpDescriptor);
 
 // listen for jump completion
 steerable.setJumpCompletionListener(function(){
@@ -89,9 +87,7 @@ path.addWaypoint(vec3);
 var jumpDescriptor = new Kompute.JumpDescriptor({
   takeoffPosition: vec2,
   landingPosition: vec3,
-  runupSatisfactionRadius: 50,
-  takeoffPositionSatisfactionRadius: 5,
-  takeoffVelocitySatisfactionRadius: 200
+  takeoffPositionSatisfactionRadius: 5
 });
 
 // add jump descriptor to the path
