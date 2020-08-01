@@ -59,13 +59,18 @@ path.addJumpDescriptor(jumpDescriptor);
 ```
 
 # Listening for Finish
-`finishCallback` property may be used to listen for `Path` finish. This callback function is executed when a `Path` is finished, if the `loop` parameter is not set to true.
+`addFinishCallback` API may be used in order to listen for a path finish. This API returns a listener ID. This ID may later be passed to `removeFinishCallback` API stop listening for the finish.
 
 ```javascript
 // set the finish callback
-path.finishCallback = function(){
+var finishCallback = function(){
   console.log("Path is finished.");
 };
+
+var listenerID = path.addFinishCallback(finishCallback);
+
+// If necessary
+// path.removeFinishCallback(listenerID);
 ```
 
 # Visualising 
