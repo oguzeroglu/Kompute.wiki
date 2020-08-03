@@ -1,3 +1,5 @@
+[Demo](https://oguzeroglu.github.io/kompute-demos-with-roygbiv/arriveBehavior/application.html)
+
 # Definition
 `ArriveBehavior` makes a steerable arrive to a target position. The steerable goes towards the target position with maximum speed until it is `slowDownRadius` units away from the target. Once it reaches there, it then slows down until it is `satisfactionRadius` units away from the target. It then stops.
 
