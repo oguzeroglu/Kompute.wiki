@@ -40,3 +40,10 @@ var hideBehavior = new Kompute.HideBehavior({
 // set behavior
 steerable.setBehavior(hideBehavior);
 ```
+
+# Excluding Objects
+`excludeFromHide` flag may be used on entities in order to exclude such entities from `HideBehavior`. This flag signals `HideBehavior` to not to hide behind this entity.
+
+```javascript
+entity.excludeFromHide = true; // steerable won't hide behind this entity
+```
