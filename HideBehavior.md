@@ -1,3 +1,6 @@
+# Demo
+Available [here](https://oguzeroglu.github.io/kompute-demos-with-roygbiv/hideBehavior/application.html).
+
 # Definition
 `HideBehavior` always tries to put an obstacle between the steerable and the entity it's hiding from. This behavior requests acceleartion if the target entity is up to `threatDistance` units away from the steerable. It then tries to find the closest obstacle and hides behind it, staying `hideDistance` units away from the obstacle.
 
