@@ -1,3 +1,7 @@
+# Demo
+
+[This demo](https://oguzeroglu.github.io/kompute-demos-with-roygbiv/autonomousBattle/application.html) uses `SeekBehavior` combined with [AvoidBehavior](https://github.com/oguzeroglu/Kompute/wiki/AvoidBehavior) when the bots are switched to shooting mode.
+
 # Definition
 `SeekBehavior` makes a steerable goes to a target position with its maximum acceleration. This behavior always seeks a position in maximum acceleration, but never actually arrives there.
 
