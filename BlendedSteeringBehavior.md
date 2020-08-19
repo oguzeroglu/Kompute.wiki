@@ -1,6 +1,6 @@
 # Demo
 
-[This demo](https://oguzeroglu.github.io/kompute-demos-with-roygbiv/autonomousBattle/application.html) includes a `BlendedSteeringBehavior` of [AvoidBehavior](https://github.com/oguzeroglu/Kompute/wiki/AvoidBehavior) and [SeekBehavior](https://github.com/oguzeroglu/Kompute/wiki/SeekBehavior) when the bots switch to shooting mode.
+[This demo](https://oguzeroglu.github.io/kompute-demos-with-roygbiv/autonomousBattle/application.html) uses a `BlendedSteeringBehavior` of [AvoidBehavior](https://github.com/oguzeroglu/Kompute/wiki/AvoidBehavior) and [SeekBehavior](https://github.com/oguzeroglu/Kompute/wiki/SeekBehavior) when the bots are switched to shooting mode.
 
 # Definition
 `BlendedSteeringBehavior` iterates through all the behaviors passed as parameter, sums up all their requested accelerations by applying their weights.
