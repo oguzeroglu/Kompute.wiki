@@ -1,6 +1,10 @@
 # Definition
 `AvoidBehavior` makes a steerable avoid other entities and steerables lying in its path. The steerable does not try to avoid entities that are more than `maxSeeAhead` units away. When a threatening entity is detected, the steerable is accelerated `maxAvoidForce` units away from the threatening entity.
 
+# Demo
+
+[This demo](https://oguzeroglu.github.io/kompute-demos-with-roygbiv/autonomousBattle/application.html) includes AvoidBehavior combined with SeekBehavior when the bots switch to shooting mode.
+
 # Usage
 ```javascript
 // create a steerable
