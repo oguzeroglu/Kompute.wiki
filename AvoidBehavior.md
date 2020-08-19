@@ -1,6 +1,6 @@
 # Demo
 
-[This demo](https://oguzeroglu.github.io/kompute-demos-with-roygbiv/autonomousBattle/application.html) includes `AvoidBehavior` combined with [SeekBehavior](https://github.com/oguzeroglu/Kompute/wiki/SeekBehavior) when the bots switch to shooting mode.
+[This demo](https://oguzeroglu.github.io/kompute-demos-with-roygbiv/autonomousBattle/application.html) uses `AvoidBehavior` combined with [SeekBehavior](https://github.com/oguzeroglu/Kompute/wiki/SeekBehavior) when the bots switch to shooting mode.
 
 # Definition
 `AvoidBehavior` makes a steerable avoid other entities and steerables lying in its path. The steerable does not try to avoid entities that are more than `maxSeeAhead` units away. When a threatening entity is detected, the steerable is accelerated `maxAvoidForce` units away from the threatening entity.
