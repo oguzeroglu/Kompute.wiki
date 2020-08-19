@@ -1,3 +1,7 @@
+# Demo
+
+[This demo](https://oguzeroglu.github.io/kompute-demos-with-roygbiv/autonomousBattle/application.html) includes `RandomPathBehavior` when the bots are randomly walking through the map.
+
 # Definition
 
 `RandomPathBehavior` chooses 2 random vertices from a `graph`, computes the shortest path between these two vertices, then delegates to [PathFollowingBehavior](https://github.com/oguzeroglu/Kompute/wiki/PathFollowingBehavior) to follow through the computed path. When the distance between the steerable and the target vertex is less than `satisfactionRadius`, `RandomPathBehavior` chooses another 2 random vertices.
