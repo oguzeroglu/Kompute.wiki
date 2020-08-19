@@ -1,6 +1,6 @@
 # Demo
 
-[This demo](https://oguzeroglu.github.io/kompute-demos-with-roygbiv/autonomousBattle/application.html) includes `RandomPathBehavior` when the bots are randomly walking through the map.
+[This demo](https://oguzeroglu.github.io/kompute-demos-with-roygbiv/autonomousBattle/application.html) uses `RandomPathBehavior` as the bots are randomly walking through the map.
 
 # Definition
 
