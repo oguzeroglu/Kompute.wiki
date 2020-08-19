@@ -1,3 +1,7 @@
+# Demo
+
+See [here](https://oguzeroglu.github.io/kompute-demos-with-roygbiv/autonomousBattle/application.html).
+
 # Definition
 Unlike other behaviors, `LookWhereYouAreGoingBehavior` behavior does not make a steerable move, but makes it face the direction it's moving.
 
