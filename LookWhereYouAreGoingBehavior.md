@@ -1,6 +1,6 @@
 # Demo
 
-See [here](https://oguzeroglu.github.io/kompute-demos-with-roygbiv/autonomousBattle/application.html).
+[This demo](https://oguzeroglu.github.io/kompute-demos-with-roygbiv/autonomousBattle/application.html) uses `LookWhereYouAreGoingBehavior` to align the gun position as the bots are randomly moving through the map.
 
 # Definition
 Unlike other behaviors, `LookWhereYouAreGoingBehavior` behavior does not make a steerable move, but makes it face the direction it's moving.
