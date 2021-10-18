@@ -48,3 +48,16 @@ A `JumpDescriptor` may be inserted into the `Graph` in order to automatically ac
 
 # Visualising
 AStar instances may be visualised via `DebugHelper#visualiseAStar` API. See [here](https://github.com/oguzeroglu/Kompute/wiki/Debugging#astar-paths).
+
+# Cost Modifier
+A cost modifier function may be passed to `AStar#findShortestPath` API. The numeric return value of this function is then added to the original cost of given path segment while computing the path. This is useful for calculating the shortest path while preventing certain entities on the way:
+```javascript
+aStar.findShortestPath(v1, v2, function(p1X, p1Y, p1Z, p2X, p2Y, p2Z){
+  // check if entity intersects with the line segment defined from (p1X, p1Y, p1Z) to (p2X, p2Y, p2Z)
+  if (entityIsOnTheWay(...)){
+    return Infinity; // Make this path segment expensive
+  }
+
+  return 0; // Do not modify the current cost of the path segment
+});
+```
